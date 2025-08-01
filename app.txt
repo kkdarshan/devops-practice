@@ -1,1 +1,1 @@
-feature:added login functionality
+Bugfix: corrected type in login model
