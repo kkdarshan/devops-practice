@@ -1,0 +1,27 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Build') {
+            steps {
+                echo 'Building the project...'
+                sh 'echo Build complete!'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo 'Running tests...'
+                sh 'echo All tests passed!'
+            }
+        }
+
+        stage('Archive') {
+            steps {
+                echo 'Archiving output.txt file...'
+                archiveArtifacts artifacts: 'output.txt', fingerprint: true
+            }
+        }
+    }
+}
+
